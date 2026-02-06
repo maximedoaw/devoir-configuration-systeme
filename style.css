@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=VT323&display=swap');
+
+*{
+    font-family: "Sour Gummy", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center; /* Centre horizontalement */
+    align-items: center;    /* Centre verticalement */
+    height: 100vh;          /* Assure que le body prend toute la hauteur de l'écran */
+    margin: 0;   
+    background-color: #333;   
+    color: #fff;     /* Évite les marges par défaut */
+  }
+  
+.container{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.line{
+    display: flex;
+    flex-direction: row;
+    font-size: 9rem;
+}
+
+.cell{
+    width: 150px;
+    border: none;
+    text-align: center;
+    background-color: #444;
+    margin: 3px;
+    border-radius: 10px;
+}
+
+.btn-reset{
+    margin-top: 20px;  
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(58, 100, 249);
+    color: #fff;
+}
+
+.btn-reset:hover{
+    cursor: pointer;
+    background-color: #fff;
+    color: rgb(58, 100, 249);
+    border: 1px solid rgb(58, 100, 249);
+}
+.container h3{
+    text-align: center;
+}
